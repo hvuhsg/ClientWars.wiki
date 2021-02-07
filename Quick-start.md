@@ -33,7 +33,8 @@ game.set_turn_method(turn)
 game.run()
 ```
 
-
-
-
-
+Lets dive in
+```
+# TODO
+# you've got the chance to try yourself, hurry up
+```
