@@ -1,0 +1,1 @@
+# The power is property of the tile and represent the power of the the tile. The goal is to have most power.
