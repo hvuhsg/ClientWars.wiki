@@ -12,6 +12,7 @@ tile = Tile(...)
 
 tile.coordinates # -> the x,y coordinates of the tile
 tile.x # -> the tile x coordinates (int value)
+tile.y # -> the tile y coordinates (int value)
 tile.left # -> return the coordinates of the left neighbor tile. (int x, int y)
 tile.right # -> return the coordinates of the right neighbor tile. (int x, int y)
 tile.up # -> return the coordinates of the up neighbor tile. (int x, int y)
