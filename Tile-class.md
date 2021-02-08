@@ -10,7 +10,7 @@ In addition the tile class provide you useful info like the owner of the tiles a
 # The propertis of tile
 tile = Tile(...)
 
-tile.coordinates # -> the x,y coordinates of the tile
+tile.coordinates() # -> return the (x,y) coordinates of the tile
 tile.x # -> the tile x coordinates (int value)
 tile.y # -> the tile y coordinates (int value)
 tile.left # -> return the coordinates of the left neighbor tile. (int x, int y)
